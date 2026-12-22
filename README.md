@@ -62,3 +62,4 @@ Set the low band to 80 Hz, pull the input trim down a few dB, and leave the rest
 Softube and Chandler Limited are trademarks of their respective owners. Softube Chandler Germanium EQ is a third-party plugin modelled after Chandler Limited hardware, and product behaviour and system requirements are determined by the vendor.
 
 <!-- m:e7919e7bc3 -->
+
